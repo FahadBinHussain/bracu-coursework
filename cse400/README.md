@@ -9,7 +9,7 @@ holds the thesis work.
 
 Moved here from Google Drive (docs `1`, `3`, `4`, `5`) on 2026-12-12.
 
-- `1.md` - Combining LLMs with Static Analyzers for Code Review Generation (Jaoua et al.)
-- `3.md` - Hiththatiyage & Kodikara (2026), AI-enhanced code review assistant for web developers
-- `4.md` - Automating Code Review Activities by Large-Scale Pre-training (Li et al.)
-- `5.md` - Li et al. (2022), CodeReviewer
+- `1.docx` - Combining LLMs with Static Analyzers for Code Review Generation (Jaoua et al.)
+- `3.docx` - Hiththatiyage & Kodikara (2026), AI-enhanced code review assistant for web developers
+- `4.docx` - Automating Code Review Activities by Large-Scale Pre-training (Li et al.)
+- `5.docx` - Li et al. (2022), CodeReviewer
